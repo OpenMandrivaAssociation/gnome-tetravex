@@ -3,11 +3,11 @@
 
 Name:		gnome-tetravex
 Version:	3.38.3
-Release:	6
+Release:	7
 Summary:	GNOME Tetravex game
 License:	GPLv2+ and CC-BY-SA
 Group:		Games/Puzzles
-URL:		https://wiki.gnome.org/Tetravex
+URL:		https://gitlab.gnome.org/GNOME/gnome-tetravex
 Source0:	https://download.gnome.org/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
 
 BuildRequires:	pkgconfig(gtk+-3.0) >= 3.4.0
